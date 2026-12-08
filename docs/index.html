@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RUU HPI Open Legal Research &amp; Data Portal — Indonesian Judicial College</title>
+  <style>
+    :root { --bg: #f8fafc; --card: #ffffff; --ink: #0f172a; --muted: #475569; --accent: #1e3a8a; --border: #e2e8f0; --warn-bg: #fef3c7; --warn-ink: #92400e; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); margin: 0; line-height: 1.6; }
+    header { background: #0f172a; color: #fff; padding: 2.5rem 1.5rem; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 1.5rem; }
+    h1 { margin: 0 0 0.5rem 0; font-size: 1.9rem; }
+    .subtitle { color: #cbd5e1; margin: 0; font-size: 1.05rem; }
+    main { padding: 2rem 0 4rem 0; }
+    .notice { background: var(--warn-bg); color: var(--warn-ink); border-left: 4px solid #d97706; padding: 1rem 1.25rem; border-radius: 6px; margin-bottom: 2rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem; }
+    .metric { font-size: 1.8rem; font-weight: 700; color: var(--accent); }
+    .label { font-size: 0.9rem; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); margin-bottom: 2rem; }
+    th, td { text-align: left; padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+    th { background: #f1f5f9; font-weight: 600; }
+    code { background: #f1f5f9; padding: 0.15rem 0.35rem; border-radius: 4px; font-size: 0.85rem; }
+    footer { border-top: 1px solid var(--border); padding: 1.5rem 0; color: var(--muted); font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>RUU HPI Open Legal Research &amp; Data Portal</h1>
+      <p class="subtitle">Indonesian Judicial College (JPAIS-IJC) &bull; Version 1.1.0 &bull; Released 2026-12-08</p>
+    </div>
+  </header>
+  <main class="container">
+    <div class="notice">
+      <strong>Batasan Empiris / Empirical Limitation:</strong> RUU HPI saat ini belum memuat data kuantitatif perkara maupun statistik lintas negara secara terperinci. Tidak terdapat angka perkara atau pola sengketa HPI nasional yang dapat dipastikan dari bahan yang tersedia. Statistik dan tren empiris memerlukan penelitian tersendiri.
+    </div>
+
+    <div class="grid">
+      <div class="card"><div class="metric">76</div><div class="label">DIM Micro-Issues Extracted (15 PIL Categories)</div></div>
+      <div class="card"><div class="metric">61 / 883</div><div class="label">Countries / Rogatory Requests (MA 2025)</div></div>
+      <div class="card"><div class="metric">20,565</div><div class="label">Anonymized 6-PTA PA Records (k &ge; 5 incl. nationality)</div></div>
+      <div class="card"><div class="metric">45</div><div class="label">Synthetic Benchmark Records (Isolated)</div></div>
+    </div>
+
+    <h2>Dataset Catalog</h2>
+    <table>
+      <thead><tr><th>Dataset</th><th>Classification</th><th>Records</th><th>Privacy / Scope</th><th>Kaggle Slug</th></tr></thead>
+      <tbody>
+        <tr><td>DIM Micro-Issues</td><td>Legal Metadata</td><td>76</td><td>Public legislative metadata (no verbatim 387-DIM inference)</td><td><code>judicialcollege/ruu-hpi-dim-microissues</code></td></tr>
+        <tr><td>MA Rogatori 2025</td><td>Empirical Observed Aggregate</td><td>61 countries (883)</td><td>Institutional aggregate; no PII</td><td><code>judicialcollege/ruu-hpi-rogatori-2025</code></td></tr>
+        <tr><td>PA Foreign-Element Metadata</td><td>Anonymized Derived</td><td>20,565</td><td>Direct PII &amp; case numbers stripped; foreign nationalities recoded; k&ge;5 on all quasi-identifiers incl. nationality; 119 records suppressed; 6-PTA scope only</td><td><code>judicialcollege/ruu-hpi-pa-anonymized-2020-2025</code></td></tr>
+        <tr><td>Synthetic PIL Benchmark</td><td>Synthetic</td><td>45</td><td><code>synthetic=true</code>, <code>not_real_case=true</code>; RAG &amp; schema testing only</td><td><code>judicialcollege/ruu-hpi-synthetic-benchmark</code></td></tr>
+      </tbody>
+    </table>
+
+    <h2>Repository &amp; Downloads</h2>
+    <p>All data, code, documentation and the policy brief live in one repository: <a href="https://github.com/bsdkijc-dev/ruu-hpi-open-research"><code>bsdkijc-dev/ruu-hpi-open-research</code></a>. Datasets are also on Kaggle under <a href="https://www.kaggle.com/judicialcollege"><code>judicialcollege</code></a> (slugs in the table above).</p>
+    <ul>
+      <li><a href="https://github.com/bsdkijc-dev/ruu-hpi-open-research/tree/main/data">Data (CSV / JSONL)</a></li>
+      <li><a href="https://github.com/bsdkijc-dev/ruu-hpi-open-research/blob/main/policy_brief/Policy_Brief_RUU_HPI_MA_RI_2026.pdf">Policy Brief PB-HPI-2026-001 (PDF)</a></li>
+      <li><a href="https://github.com/bsdkijc-dev/ruu-hpi-open-research/blob/main/PRIVACY_AND_ANONYMIZATION.md">Privacy &amp; anonymization protocol (incl. v1.1.0 correction)</a></li>
+      <li><a href="https://github.com/bsdkijc-dev/ruu-hpi-open-research/blob/main/LIMITATIONS.md">Limitations</a></li>
+    </ul>
+
+    <h2>Quality Assurance &amp; Citation</h2>
+    <p>All datasets pass 6/6 automated <code>pytest</code> checks (schema integrity, zero-PII regex audit, k&ge;5 including nationality, synthetic isolation, and Rogatori arithmetic verification). Research analysis does not represent an official institutional position of Mahkamah Agung RI.</p>
+  </main>
+  <footer>
+    <div class="container">Indonesian Judicial College (JPAIS-IJC) &bull; CC-BY-4.0 (Data/Docs) &amp; MIT (Code)</div>
+  </footer>
+</body>
+</html>
