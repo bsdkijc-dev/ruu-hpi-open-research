@@ -1,0 +1,6 @@
+downloads/
+.pytest_cache/
+__pycache__/
+# full PA CSV is distributed gzipped in data/ and on Kaggle
+data/pa_anonymized/hpi_pa_anonymized_2020_2025.csv
+kaggle_bundles/ruu-hpi-pa-anonymized-2020-2025/hpi_pa_anonymized_2020_2025.csv
