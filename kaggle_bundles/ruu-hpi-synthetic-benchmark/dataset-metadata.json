@@ -1,0 +1,16 @@
+{
+  "title": "RUU HPI Synthetic Legal Benchmark",
+  "id": "judicialcollege/ruu-hpi-synthetic-benchmark",
+  "subtitle": "45 labeled synthetic Indonesian PIL scenarios for RAG testing",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "law",
+    "synthetic-data",
+    "nlp",
+    "benchmark"
+  ]
+}
