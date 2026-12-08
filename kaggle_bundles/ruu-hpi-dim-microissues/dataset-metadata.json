@@ -1,0 +1,16 @@
+{
+  "title": "RUU HPI DIM Micro-Issues Taxonomy",
+  "id": "judicialcollege/ruu-hpi-dim-microissues",
+  "subtitle": "76 structured RUU HPI DIM micro-issues mapped to 15 PIL categories",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "law",
+    "indonesia",
+    "nlp",
+    "legal-research"
+  ]
+}
