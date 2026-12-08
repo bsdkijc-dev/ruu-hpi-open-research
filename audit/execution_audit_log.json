@@ -1,0 +1,114 @@
+{
+  "pipeline_name": "RUU HPI Open Research Ecosystem",
+  "version": "1.0.0",
+  "execution_timestamp_utc": "2026-12-08T06:48:34.037134+00:00",
+  "research_statement": "RUU HPI saat ini belum memuat data kuantitatif perkara maupun statistik lintas negara secara terperinci. Tidak terdapat angka perkara atau pola sengketa HPI nasional yang dapat dipastikan dari bahan yang tersedia. Statistik dan tren empiris memerlukan penelitian tersendiri.",
+  "phases": {
+    "phase_1_inventory": {
+      "total_sources": 11,
+      "local_sources": 3,
+      "web_sources": 8,
+      "status": "COMPLETED"
+    },
+    "phase_2_3_dim_extraction": {
+      "total_dim_microissues": 76,
+      "taxonomy_categories": 15,
+      "taxonomy_distribution": {
+        "Recognition and enforcement": 17,
+        "General PIL Principles": 13,
+        "International family law": 8,
+        "Jurisdiction": 7,
+        "International contracts": 6,
+        "Cross-border succession": 5,
+        "Qualification": 4,
+        "Property and real rights": 3,
+        "Public policy exception": 2,
+        "Mandatory rules": 2,
+        "Renvoi": 2,
+        "Procedural cooperation": 2,
+        "Legal capacity and personal status": 2,
+        "Transitional & Lex Specialis": 2,
+        "Foreign law ascertainment": 1
+      },
+      "status": "COMPLETED"
+    },
+    "phase_5a_rogatori_2025": {
+      "countries_count": 61,
+      "pa_panggilan_sum": 119,
+      "pa_pemberitahuan_sum": 69,
+      "pa_total_sum": 188,
+      "pu_panggilan_sum": 409,
+      "pu_pemberitahuan_sum": 286,
+      "pu_total_sum": 695,
+      "grand_total_sum": 883,
+      "top_5_countries": [
+        {
+          "country": "Singapore",
+          "pa_total": 12,
+          "pu_total": 161,
+          "grand_total": 173
+        },
+        {
+          "country": "United States Of America",
+          "pa_total": 26,
+          "pu_total": 76,
+          "grand_total": 102
+        },
+        {
+          "country": "Malaysia",
+          "pa_total": 35,
+          "pu_total": 44,
+          "grand_total": 79
+        },
+        {
+          "country": "Australia",
+          "pa_total": 12,
+          "pu_total": 42,
+          "grand_total": 54
+        },
+        {
+          "country": "Japan",
+          "pa_total": 12,
+          "pu_total": 37,
+          "grand_total": 49
+        }
+      ]
+    },
+    "phase_5b_pa_anonymization": {
+      "total_records": 20684,
+      "by_year": {
+        "2020": 2707,
+        "2021": 3066,
+        "2022": 3688,
+        "2023": 3692,
+        "2024": 4162,
+        "2025": 3369
+      },
+      "by_pta_region": {
+        "PTA SURABAYA": 11429,
+        "PTA BANDUNG": 8876,
+        "PTA BALI": 186,
+        "PTA MATARAM": 150,
+        "PTA MAKASSAR": 23,
+        "PTA KEPULAUAN RIAU": 20
+      },
+      "by_cross_border_element": {
+        "WNI_WNI_Foreign_Domicile_or_Element": 20328,
+        "Mixed_Nationality_WNI_WNA": 353,
+        "WNA_WNA_Cross_Border": 3
+      },
+      "k_lt_5_generalized_count": 215,
+      "low_risk_k5_count": 20469
+    },
+    "phase_5c_synthetic_benchmark": {
+      "total_synthetic_records": 45,
+      "all_marked_synthetic": true,
+      "all_marked_not_real_case": true,
+      "status": "COMPLETED"
+    },
+    "phase_5d_research_gaps": {
+      "total_gaps_documented": 5,
+      "status": "COMPLETED"
+    }
+  }
+}

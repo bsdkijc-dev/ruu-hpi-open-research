@@ -1,0 +1,10 @@
+{
+  "input_records": 20684,
+  "small_before": 226,
+  "small_after_nationality_recode": 129,
+  "case_type_generalized": 129,
+  "small_after_case_type": 119,
+  "suppressed_records": 119,
+  "output_records": 20565,
+  "min_k": 5
+}
