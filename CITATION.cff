@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this research ecosystem or dataset, please cite it as below."
+title: "RUU HPI Open Legal Research, Data Anonymization & Open-Data Publication Ecosystem"
+version: 1.1.0
+date-released: 2026-12-08
+authors:
+  - family-names: Mustafa
+    given-names: Cecep
+    affiliation: Indonesian Judicial College (JPAIS-IJC)
+license: CC-BY-4.0
+repository-code: "https://github.com/bsdkijc-dev/ruu-hpi-open-research"
+url: "https://bsdkijc-dev.github.io/ruu-hpi-open-research/"

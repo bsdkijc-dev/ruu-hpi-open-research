@@ -1,0 +1,232 @@
+{
+  "version": "1.1.0",
+  "generated_utc": "2026-12-08T07:09:23Z",
+  "research_statement": "RUU HPI saat ini belum memuat data kuantitatif perkara maupun statistik lintas negara secara terperinci. Tidak terdapat angka perkara atau pola sengketa HPI nasional yang dapat dipastikan dari bahan yang tersedia. Statistik dan tren empiris memerlukan penelitian tersendiri.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 229,
+      "sha256": "332ccc97c58fba13d9e432549386d7c705785ba8162f40d93deb1c66bfaf6847"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1392,
+      "sha256": "dee3cab16cfce3247aa6d52f2598a852203cdbbc870b43a73775122379ed32a1"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 500,
+      "sha256": "0ca3467f98aa6594445e34f8e501b395c131c0c7b85a3299b9442843f312f93b"
+    },
+    {
+      "path": "DATA_DICTIONARY.md",
+      "bytes": 1174,
+      "sha256": "1d79084b0dc99fc8ecefc5750082da73e98b9aa24c35397eed1a1907aac835b4"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 157,
+      "sha256": "999089a0e5803120286e130c619301f5bd30e998c797406eaab2b7c8b4bc52ef"
+    },
+    {
+      "path": "LIMITATIONS.md",
+      "bytes": 1563,
+      "sha256": "d2217d6d1c7982934d51e6a73c06058c0654ad3d24beeb36dee03e7c01a0dc0e"
+    },
+    {
+      "path": "METHODOLOGY.md",
+      "bytes": 1051,
+      "sha256": "3e56a05adb5e7a500329ddd5f815b4edf5da77e52dc4cb92639dffc8096840e5"
+    },
+    {
+      "path": "PRIVACY_AND_ANONYMIZATION.md",
+      "bytes": 2941,
+      "sha256": "5d7d23e33f8371a79e3ca3f10924ca4de0cedc1087d1f3ededf5ef1351b4df63"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3180,
+      "sha256": "b963398a6b61f2d76f0788567ea6ba035b1d1eaa1233f95ea9b729c2880e33ec"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 3193,
+      "sha256": "6dbf811a781ea8c36a285855a9d32f4937200c5888db62ee3f5f2f78d54db0a5"
+    },
+    {
+      "path": "audit/execution_audit_log.json",
+      "bytes": 3305,
+      "sha256": "d04d9800867403ee5b9e7eaaffda88e900ea6bcfd73aa7eabc8d10f9121aedf3"
+    },
+    {
+      "path": "audit/reanonymization_v1_1_log.json",
+      "bytes": 226,
+      "sha256": "294c5023f090ae0cb89c8549702eb414cc0e66ddd2072ef55709cdf6e98cd17c"
+    },
+    {
+      "path": "data/dim_microissues/dim_microissues.csv",
+      "bytes": 86124,
+      "sha256": "e147da1903be668dbc867007c448bc8af2951a65e96af360e77de4c9ea66ee9a"
+    },
+    {
+      "path": "data/dim_microissues/dim_microissues.jsonl",
+      "bytes": 135683,
+      "sha256": "3b760024dd8c5e3321256a374499b7ad433865c70f3f23ffdc81f6961a1afe6f"
+    },
+    {
+      "path": "data/dim_microissues/hpi_taxonomy.json",
+      "bytes": 545,
+      "sha256": "8573fb88a8fea20bd37ac265056bee19d81fcfa680be92797ad8e63bbd004212"
+    },
+    {
+      "path": "data/pa_anonymized/hpi_pa_anonymized_2020_2025.csv.gz",
+      "bytes": 136347,
+      "sha256": "be2dba83c49092a5f4f1815fd610dd9e9fbe14fd002a85951002000087011f56"
+    },
+    {
+      "path": "data/pa_anonymized/hpi_pa_anonymized_sample_100.csv",
+      "bytes": 81335,
+      "sha256": "080d545f2a8428081ebddf430ffab3511b52a13e87725773cd42d42d73c87228"
+    },
+    {
+      "path": "data/research_gaps/research_gaps.csv",
+      "bytes": 3560,
+      "sha256": "3fba232ea7fefbb043eb361144f89ff01a674c52de21a89909ae1190a6118a99"
+    },
+    {
+      "path": "data/research_gaps/research_gaps.jsonl",
+      "bytes": 4124,
+      "sha256": "9e2dd719bdaa7a2933ed054e7444f39a0baa82b060545ee8c10652e0677f57f5"
+    },
+    {
+      "path": "data/rogatori_2025/rogatori_2025_by_country.csv",
+      "bytes": 20862,
+      "sha256": "ca773d571e13a079a95bd11d13cd3060d92d0bb6bcb6d5247ca9cc1435517b99"
+    },
+    {
+      "path": "data/rogatori_2025/rogatori_2025_by_country.jsonl",
+      "bytes": 41120,
+      "sha256": "5c3a5b8c1f36c4480cdb0fa08b9bbb9ca324ad47540f53e12081334b90b609c7"
+    },
+    {
+      "path": "data/sources_manifest.csv",
+      "bytes": 4129,
+      "sha256": "ce04b757e9d0f6b606d36d16b039bbf01ebe5ff1b8a2e0fb93fdfdb993d57fc7"
+    },
+    {
+      "path": "data/synthetic_benchmark/synthetic_hpi_benchmark.csv",
+      "bytes": 55764,
+      "sha256": "2f5f5a74fe84d87b0643e20691d2a122309a27f77a29c7055980a3860654f006"
+    },
+    {
+      "path": "data/synthetic_benchmark/synthetic_hpi_benchmark.jsonl",
+      "bytes": 85238,
+      "sha256": "f7184a5b67107d880bf0c05ae26a693e270ce1c2980b35777489f381e80f2107"
+    },
+    {
+      "path": "docs/index.html",
+      "bytes": 5845,
+      "sha256": "55af8c531ae50faf9350f77886d2721ca9da091b860231dbf39e3abf178517d6"
+    },
+    {
+      "path": "kaggle_bundles/UPLOAD_TO_KAGGLE.sh",
+      "bytes": 369,
+      "sha256": "c71eed982d7e54138250f99bd381a0d4e36de8dc5975c823068f9b36e91b4be2"
+    },
+    {
+      "path": "kaggle_bundles/ruu-hpi-dim-microissues/LIMITATIONS.md",
+      "bytes": 1563,
+      "sha256": "d2217d6d1c7982934d51e6a73c06058c0654ad3d24beeb36dee03e7c01a0dc0e"
+    },
+    {
+      "path": "kaggle_bundles/ruu-hpi-dim-microissues/dataset-metadata.json",
+      "bytes": 325,
+      "sha256": "658f24b6cd0e9bd0721d33c31df59950b0fed3b98f25dae4ac449505914e958d"
+    },
+    {
+      "path": "kaggle_bundles/ruu-hpi-dim-microissues/dim_microissues.csv",
+      "bytes": 86124,
+      "sha256": "e147da1903be668dbc867007c448bc8af2951a65e96af360e77de4c9ea66ee9a"
+    },
+    {
+      "path": "kaggle_bundles/ruu-hpi-dim-microissues/hpi_taxonomy.json",
+      "bytes": 545,
+      "sha256": "8573fb88a8fea20bd37ac265056bee19d81fcfa680be92797ad8e63bbd004212"
+    },
+    {
+      "path": "kaggle_bundles/ruu-hpi-pa-anonymized-2020-2025/LIMITATIONS.md",
+      "bytes": 1563,
+      "sha256": "d2217d6d1c7982934d51e6a73c06058c0654ad3d24beeb36dee03e7c01a0dc0e"
+    },
+    {
+      "path": "kaggle_bundles/ruu-hpi-pa-anonymized-2020-2025/dataset-metadata.json",
+      "bytes": 350,
+      "sha256": "2a20bb2ff0838dbf4fb2d3354741cf105d898f4be2ba57d8ba198aeec1aed590"
+    },
+    {
+      "path": "kaggle_bundles/ruu-hpi-rogatori-2025/LIMITATIONS.md",
+      "bytes": 1563,
+      "sha256": "d2217d6d1c7982934d51e6a73c06058c0654ad3d24beeb36dee03e7c01a0dc0e"
+    },
+    {
+      "path": "kaggle_bundles/ruu-hpi-rogatori-2025/dataset-metadata.json",
+      "bytes": 335,
+      "sha256": "5a63c307483b9b19883cedf7dcc57cd4b0d9f53a3e00cd1af68dbdeceb2fea9f"
+    },
+    {
+      "path": "kaggle_bundles/ruu-hpi-rogatori-2025/rogatori_2025_by_country.csv",
+      "bytes": 20862,
+      "sha256": "ca773d571e13a079a95bd11d13cd3060d92d0bb6bcb6d5247ca9cc1435517b99"
+    },
+    {
+      "path": "kaggle_bundles/ruu-hpi-synthetic-benchmark/LIMITATIONS.md",
+      "bytes": 1563,
+      "sha256": "d2217d6d1c7982934d51e6a73c06058c0654ad3d24beeb36dee03e7c01a0dc0e"
+    },
+    {
+      "path": "kaggle_bundles/ruu-hpi-synthetic-benchmark/dataset-metadata.json",
+      "bytes": 324,
+      "sha256": "6b418b0c5462e176b0876d602a1951749ef1be11b293caa31b68cac021bd12c2"
+    },
+    {
+      "path": "kaggle_bundles/ruu-hpi-synthetic-benchmark/synthetic_hpi_benchmark.csv",
+      "bytes": 55764,
+      "sha256": "2f5f5a74fe84d87b0643e20691d2a122309a27f77a29c7055980a3860654f006"
+    },
+    {
+      "path": "kaggle_bundles/ruu-hpi-synthetic-benchmark/synthetic_hpi_benchmark.jsonl",
+      "bytes": 85238,
+      "sha256": "f7184a5b67107d880bf0c05ae26a693e270ce1c2980b35777489f381e80f2107"
+    },
+    {
+      "path": "policy_brief/Policy_Brief_RUU_HPI_MA_RI_2026.pdf",
+      "bytes": 6872,
+      "sha256": "0351480a3ccaa6a1f3e02e8a4ddccbb1732ca04916c622c35579f0bbd0df2e00"
+    },
+    {
+      "path": "src/build_policy_brief.py",
+      "bytes": 9333,
+      "sha256": "f8a786b1afe62ebec5dc89b2eed478208ea8d13de32811b984966fada5bbc67e"
+    },
+    {
+      "path": "src/build_publication_ecosystem.py",
+      "bytes": 22500,
+      "sha256": "b24bdcf196d375b301b25908f3cacb141c9dc0018ce1b5d0e4ce5aa1dc1f93a2"
+    },
+    {
+      "path": "src/reanonymize_v1_1.py",
+      "bytes": 2958,
+      "sha256": "6ddcae3b4e63ebcd7fa51392ec718ca06cdca8441a5def56b06564b8ae622f29"
+    },
+    {
+      "path": "src/run_pipeline.py",
+      "bytes": 37400,
+      "sha256": "44a38266c2420760a647db1c3d5c70d476c79e8ef05afb7224cd685eb50a1bfd"
+    },
+    {
+      "path": "tests/test_pipeline_quality.py",
+      "bytes": 3429,
+      "sha256": "c35c6755df06c2648047b336a9732f2e1d56156a3d9e8df9eb4618b16caf1884"
+    }
+  ]
+}
